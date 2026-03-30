@@ -1,0 +1,361 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #FFF8F2;
+  color: black;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: #D88CA1;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.navbar h2 {
+  color: black;
+}
+
+.navbar a {
+  position: relative;
+  transition: 0.3s;
+}
+
+.navbar a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: #F5D08C;
+  left: 0;
+  bottom: -5px;
+  transition: 0.3s;
+}
+
+.navbar a:hover::after {
+  width: 100%;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+}
+
+.navbar li {
+  margin: 0 10px;
+  padding-top: 10px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: black;
+}
+
+/* Hero */
+.hero {
+  height: 85vh;
+  background: url('./imgs/hero\ img.jpg') center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-text {
+  background: rgba(255, 248, 242, 0.8);
+  padding: 10px;
+  height: 170px;
+  text-align: center;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+.btn {
+  background: #F5D08C;
+  padding: 10px 20px;
+  border-radius: 25px;
+  color: black;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #E1B86B;;
+  transform: scale(1.05);
+}
+
+/* Products */
+.products {
+  padding: 30px;
+}
+
+.product-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.product img {
+  width: 100%;
+  height: 78%;
+  border-radius: 10px;
+}
+
+.product button {
+  background: #F5D08C;
+  border: none;
+  padding: 8px;
+  color: black;
+  cursor: pointer;
+}
+
+.product {
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.product:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.393);
+}
+
+.product img {
+  transition: 0.3s;
+}
+
+.product:hover img {
+  transform: scale(1.05);
+}
+
+.product button {
+  transition: 0.3s;
+}
+
+.product button:hover {
+  background: #E1B86B;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Cart */
+.cart-item {
+  background: white;
+  margin: 10px;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.cart-item button {
+  margin: 5px;
+}
+
+/* checkout */
+.checkout {
+  max-width: 400px;
+  margin: auto;
+  padding: 120px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.checkout input {
+  width: 90%;
+  margin: 10px;
+  padding: 10px;
+  border: 1px solid #F5E0DC;
+  border-radius: 8px;
+}
+
+.checkout button {
+  background: #F5D08C;
+  border: none;
+  padding: 10px 20px;
+  color: black;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.checkout button:hover {
+  background: #E1B86B;
+}
+
+#message {
+  margin-top: 15px;
+  color: green;
+  font-weight: bold;
+}
+
+/* about, contact */
+.about {
+  max-width: 600px;
+  margin: auto;
+  padding: 200px;
+  text-align: center;
+}
+
+.contact {
+  max-width: 600px;
+  margin: auto;
+  padding: 120px;
+  text-align: center;
+}
+
+.contact #contact-form input, .contact textarea {
+  width: 90%;
+  margin: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #F5E0DC;
+}
+
+.contact button {
+  background: #F5D08C;
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+.contact button:hover {
+  background: #E1B86B;
+}
+
+#contact-msg {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* login */
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  animation: fadeIn 1s ease;
+}
+
+.login-box input {
+  width: 90%;
+  margin: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.login-box button {
+  background: #F5D08C;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  color: black;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-box button:hover {
+  background: #E1B86B;
+}
+
+#login-msg {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.login-container {
+  margin-top: -60px; 
+}
+
+/* للموبايل */
+@media (max-width: 768px) {
+
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .product-container {
+    flex-direction: column;
+  }
+
+  .hero {
+    height: 50vh;
+  }
+
+}
+
+/* Tablets */
+@media (max-width: 992px) {
+  .product-container {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .product {
+    width: 45%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .product {
+    width: 90%;
+  }
+
+  .hero h1 {
+    font-size: 20px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  
+  .hero {
+    height: 40vh;
+  }
+  
+  .hero-text {
+    padding: 10px;
+  }
+  
+  .hero p {
+    font-size: 12px;
+  }
+}
+
+section {
+  margin: 10px;
+}
+
+html {
+  scroll-behavior: smooth;
+}

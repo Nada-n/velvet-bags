@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Products</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+  <h2>VelVet_BAGS</h2>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="cart.html">Cart</a></li>
+    <li><a href="login.html">Login</a></li>
+  </ul>
+</nav>
+
+<section class="products">
+  <h2>All Bags</h2>
+
+  <div class="product-container">
+
+    <div class="product">
+      <img src="./imgs/Classic Handbag.jpeg">
+      <h3>Classic Handbag</h3>
+      <p>$50</p>
+      <button onclick="addToCart('Classic Handbag',50)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="./imgs/Modern Backpack.jpg">
+      <h3>Modern Backpack</h3>
+      <p>$65</p>
+      <button onclick="addToCart('Modern Backpack',65)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="./imgs/Luxury Bag.jpg">
+      <h3>Luxury Bag</h3>
+      <p>$80</p>
+      <button onclick="addToCart('Luxury Bag',80)">Add to Cart</button>
+    </div>
+
+  </div>
+</section>
+
+<script src="./js/script.js"></script>
+</body>
+</html>
